@@ -129,6 +129,33 @@ tbody tr:hover {
     font-weight: bold;
 }
 
+/* Tarjetas de Historia y Récords */
+.datos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-top: 1.2rem;
+}
+
+.dato-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid var(--dorado);
+    border-radius: 8px;
+    padding: 1.2rem;
+}
+
+.dato-card h3 {
+    color: var(--azul-oscuro);
+    font-size: 1.05rem;
+    margin-bottom: 0.5rem;
+}
+
+.dato-card p {
+    font-size: 0.92rem;
+    color: #334155;
+}
+
 /* Pie de página */
 /* Etiquetas de posición de jugadores */
 .pos {
