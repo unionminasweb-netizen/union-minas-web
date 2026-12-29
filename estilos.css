@@ -1,0 +1,156 @@
+/* Estilos generales y colores del Unión Minas */
+:root {
+    --azul-oscuro: #0a1f44;
+    --azul-minas: #133b82;
+    --dorado: #f4b400;
+    --fondo: #f4f6f9;
+    --texto: #1e293b;
+    --blanco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* Cabecera y menú */
+header {
+    background: linear-gradient(135deg, var(--azul-oscuro), var(--azul-minas));
+    color: var(--blanco);
+    text-align: center;
+    padding: 2.5rem 1rem 1.5rem;
+    border-bottom: 4px solid var(--dorado);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-top: 0.4rem;
+    font-size: 1rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 1.5rem;
+}
+
+nav a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: var(--dorado);
+    color: var(--azul-oscuro);
+}
+
+/* Contenido principal en tarjetas */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    display: grid;
+    gap: 1.5rem;
+}
+
+section {
+    background: var(--blanco);
+    padding: 1.8rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid var(--azul-minas);
+}
+
+section h2 {
+    color: var(--azul-oscuro);
+    margin-bottom: 0.8rem;
+    font-size: 1.4rem;
+}
+
+article h3 {
+    color: var(--azul-minas);
+    margin-bottom: 0.4rem;
+}
+
+/* Tablas deportivas */
+.tabla-contenedor {
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+thead {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+}
+
+th, td {
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.badge {
+    background-color: var(--dorado);
+    color: var(--azul-oscuro);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+/* Pie de página */
+/* Etiquetas de posición de jugadores */
+.pos {
+    display: inline-block;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.por { background-color: #d97706; } /* Naranja para arqueros */
+.def { background-color: #1d4ed8; } /* Azul para defensas */
+.vol { background-color: #059669; } /* Verde para volantes */
+.del { background-color: #dc2626; } /* Rojo para delanteros */
+
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    background-color: var(--azul-oscuro);
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
